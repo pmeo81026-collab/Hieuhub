@@ -1,5 +1,5 @@
 -- Load script gốc
-loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/plgllK5NhVeCv5ze/raw"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/pmeo81026-collab/Loader/refs/heads/main/script.obfuscated.lua"))()
 
 task.wait(6)
 
@@ -155,4 +155,5 @@ button.MouseButton1Click:Connect(function()
 		end
 	end)
 end)
+
 
