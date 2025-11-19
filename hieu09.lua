@@ -41,7 +41,7 @@ byLabel.BackgroundTransparency = 1
 byLabel.Position = UDim2.new(0, 14, 0, 40)
 byLabel.Size = UDim2.fromOffset(232, 20)
 byLabel.Font = Enum.Font.GothamSemibold
-byLabel.Text = "by PhongScript"
+byLabel.Text = "by "hiếu cuto
 byLabel.TextSize = 16
 byLabel.TextColor3 = Color3.fromRGB(0, 255, 200)
 byLabel.TextXAlignment = Enum.TextXAlignment.Left
@@ -66,13 +66,13 @@ grad.Color = ColorSequence.new{
 	ColorSequenceKeypoint.new(1, Color3.fromRGB(0,170,255))
 }
 
--- Chữ “PhongScript” nhỏ, neon 7 màu
+-- Chữ “hieudeptrai” nhỏ, neon 7 màu
 local neonText = Instance.new("TextLabel")
 neonText.AnchorPoint = Vector2.new(0.5, 0)
 neonText.Position = UDim2.new(0.5, 0, 0.05, 0)
 neonText.Size = UDim2.fromOffset(300, 40)
 neonText.BackgroundTransparency = 1
-neonText.Text = "PhongScript"
+neonText.Text = "hieudeptrai
 neonText.Font = Enum.Font.GothamBlack
 neonText.TextScaled = true
 neonText.TextTransparency = 1
@@ -155,3 +155,4 @@ button.MouseButton1Click:Connect(function()
 		end
 	end)
 end)
+
